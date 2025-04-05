@@ -17,3 +17,19 @@ https://api.businesscentral.dynamics.com/V2.0/4b12c967-0958-4d5f-ae73-460055fbb2
 
 6. POST the Journal Lines ( The Template and Batch names are part of Payload)
 https://api.businesscentral.dynamics.com/V2.0/4b12c967-0958-4d5f-ae73-460055fbb27d/Sandbox/api/GTKIPL/GTKAPI/v2.0/companies(3eeece6c-12a8-eb11-bb5f-000d3a392f4b)/JournalLines
+
+The following is an example payload for the Scenario Number 6
+
+{
+    "journalBatchId": "79540614-4e10-f011-9346-000d3ac78b5e",
+    "journalTemplateName": "GENERAL",
+    "documentType": "Invoice",
+    "accountType": "G/L Account",
+    "accountNo": "6410",
+    "postingDate": "2025-02-26",
+    "documentNo": "AAA",
+    "externalDocumentNo": "BBB",
+    "description": "CCC",
+    "amount": 66.68,
+    "currencyCode": "MYR"
+}
