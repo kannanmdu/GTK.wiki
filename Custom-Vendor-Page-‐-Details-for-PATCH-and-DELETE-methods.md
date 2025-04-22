@@ -1,5 +1,12 @@
 To provide the `If-Match` key in a `PATCH` or `DELETE` request for an API page in Business Central, you need to include the `If-Match` header in your HTTP request. The value of the `If-Match` header should be the `etag` of the record you want to update or delete.
 
+Base URL - https://api.businesscentral.dynamics.com/v2.0/{tenantId}/{environment}/api/GTKIPL/GTKAPI/v2.0/
+
+Incase of Sandbox it will be
+
+https://api.businesscentral.dynamics.com/V2.0/4b12c967-0958-4d5f-ae73-460055fbb27d/Sandbox
+
+
 ### Steps:
 1. **Retrieve the Record's ETag**:
    - Perform a `GET` request to fetch the record.
